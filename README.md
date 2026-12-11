@@ -1,13 +1,12 @@
-# j97-bot
 name: J97 watcher
 
 on:
   schedule:
-    - cron: "*/5 * * * *"   # every 5 minutes (GitHub may delay a few minutes)
-  workflow_dispatch:         # lets you press "Run workflow" to test
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
 
 permissions:
-  contents: write            # needed to save seen.json back to the repo
+  contents: write
 
 concurrency:
   group: j97-watcher
